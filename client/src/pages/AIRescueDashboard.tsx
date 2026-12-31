@@ -18,6 +18,7 @@ import { LeaveNotice, RescueAnalysis, TimetableSlot } from '../types';
 import { JSPMLogo } from '../components/JSPMLogo';
 
 const QUICK_PROMPTS = [
+  'Patil sir is on leave after 11 AM.',
   'Prof. Suresh Patil is on leave today',
   'Prof. Kavita Rao is unavailable after 11:00 AM',
   'Room 204 is under maintenance today',

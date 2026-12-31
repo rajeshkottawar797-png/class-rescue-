@@ -13,6 +13,7 @@ import {
 import { useAuth } from '../context/AuthContext';
 import { Logo } from './Logo';
 import { JSPMLogo } from './JSPMLogo';
+import { IS_DEMO_MODE } from '../api';
 
 interface SidebarLayoutProps {
   children: React.ReactNode;
@@ -216,6 +217,11 @@ export function SidebarLayout({ children, pendingNoticesCount = 0 }: SidebarLayo
             </div>
 
             <div className="flex items-center gap-3">
+              {IS_DEMO_MODE && (
+                <span className="rounded-full bg-[#6246EA]/10 border border-[#6246EA]/30 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#6246EA]">
+                  DEMO MODE
+                </span>
+              )}
               <div className="hidden sm:flex items-center gap-1.5 rounded-full bg-[#20C997]/10 border border-[#20C997]/25 px-3 py-1 text-xs font-semibold text-[#111827]">
                 <CheckCircle2 className="h-3.5 w-3.5 text-[#20C997]" />
                 <span>All changes saved</span>

@@ -19,6 +19,7 @@ import { useAuth } from '../context/AuthContext';
 import { UserRole } from '../types';
 import { Logo } from '../components/Logo';
 import { JSPMLogo } from '../components/JSPMLogo';
+import { IS_DEMO_MODE } from '../api';
 import { apiFetch } from '../api';
 
 const DEMO_ACCOUNTS: Record<
@@ -118,8 +119,15 @@ export function LoginPage() {
 
       {/* Top Navigation Bar */}
       <header className="relative z-10 w-full border-b border-slate-200/70 bg-white/80 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-4 sm:px-8 py-3.5 flex items-center justify-between">
-          <Logo />
+        <div className="max-w-6xl mx-auto px-4 sm:px-8 py-3.5 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <Logo />
+            {IS_DEMO_MODE && (
+              <span className="rounded-full bg-[#6246EA]/10 border border-[#6246EA]/30 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-[#6246EA]">
+                DEMO MODE
+              </span>
+            )}
+          </div>
           <div className="hidden sm:flex items-center gap-2.5 rounded-full bg-[#EAF4FF] border border-[#00B8D9]/25 pl-2 pr-3.5 py-1 text-xs font-semibold text-[#111827]">
             <JSPMLogo size="sm" />
             <span>Rajarshi Shahu College of Engineering, Pune</span>
