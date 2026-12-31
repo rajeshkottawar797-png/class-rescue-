@@ -1,0 +1,14 @@
+{
+  "name": "classrescue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClassRescue - AI-Powered Smart College Timetable Management System",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
